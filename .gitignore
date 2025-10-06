@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Virtual envs ---
+venv/
+tf-env/
+.venv/
+
+# --- Datasets & large artifacts ---
+data/
+GTSRB.zip
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# --- Models & checkpoints ---
+models/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.joblib
+*.pkl
+
+# --- Outputs (allow small, block large arrays) ---
+outputs/*.npy
+outputs/*.npz
+outputs/*.npz.gz
+# keep result images/CSVs by default:
+!outputs/*.png
+!outputs/*.jpg
+!outputs/*.jpeg
+!outputs/*.csv
+
+# --- OS/Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
